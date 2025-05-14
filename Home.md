@@ -1,1 +1,2 @@
-Welcome to the GOFStudy wiki!
+주차별 스터디 진행 현황을 기록합니다. 
+
