@@ -5,8 +5,9 @@ https://ariari-ewha.atlassian.net/wiki/external/ZTRhNjdiMGQ0OTc4NGI1YWIyODkxMjJj
 https://www.notion.so/Chapter-3-1f711a93d53c80a68656c6d56e241fbc?pvs=4
 ## 예림
 https://grey-tarsier-2a3.notion.site/2-Chapter-3-1f7ab2bdbd4f80dc8f06fa3ccddf71b6
+https://grey-tarsier-2a3.notion.site/1faab2bdbd4f80418631c6311572edfe
 ## 윤아
-
+https://www.notion.so/Gof-1fadff9ab54e803cb68adcf52fcf2a1a?pvs=4
 
 # 생각 공유
 ## 유진
